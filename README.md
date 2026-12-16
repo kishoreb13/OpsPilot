@@ -1,7 +1,8 @@
 
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2B,50:087E8B,100:2563EB&height=220&section=header&text=OPSPILOT&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=CLOUD%20OPERATIONS%20%26%20DEPLOYMENT%20INTELLIGENCE&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="OpsPilot Cloud Operations Banner"/>
+<div align="center">
+  <img src="docs/opspilot-banner.svg" width="100%" alt="OpsPilot Banner"/>
+</div>
 
 <br/>
 
