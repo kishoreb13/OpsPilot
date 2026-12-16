@@ -1,120 +1,176 @@
 &#x20;\<div align="center">
 
 \<a href="[https://github.com/kishoreb13/OpsPilot](https://github.com/kishoreb13/OpsPilot)">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rounded&height=210&color=0:071A2B,45:123E63,100:168AAD&text=OpsPilot&fontColor=FFFFFF&fontSize=64&fontAlignY=40&desc=CLOUD%20OPERATIONS%20%7C%20DEPLOYMENT%20INTELLIGENCE&descAlignY=65&descSize=15&animation=fadeIn](https://capsule-render.vercel.app/api?type=rounded\&height=210\&color=0:071A2B,45:123E63,100:168AAD\&text=OpsPilot\&fontColor=FFFFFF\&fontSize=64\&fontAlignY=40\&desc=CLOUD%20OPERATIONS%20%7C%20DEPLOYMENT%20INTELLIGENCE\&descAlignY=65\&descSize=15\&animation=fadeIn)" width="100%" alt="OpsPilot banner"/>
+\<img src="[https://capsule-render.vercel.app/api?type=venom&height=220&color=0:071A2B,35:123E63,70:087E8B,100:2563EB&text=OPSPILOT&fontColor=FFFFFF&fontSize=65&fontAlignY=42&desc=CLOUD%20OPERATIONS%20%26%20DEPLOYMENT%20INTELLIGENCE&descSize=16&descAlignY=65&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=220\&color=0:071A2B,35:123E63,70:087E8B,100:2563EB\&text=OPSPILOT\&fontColor=FFFFFF\&fontSize=65\&fontAlignY=42\&desc=CLOUD%20OPERATIONS%20%26%20DEPLOYMENT%20INTELLIGENCE\&descSize=16\&descAlignY=65\&animation=fadeIn)" width="100%" alt="OpsPilot"/>
 \</a>
 
 \<br/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=One+workspace.+Complete+operational+visibility.;Manage+Projects+%7C+Services+%7C+Incidents+%7C+Deployments;Built+with+the+MERN+Stack](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=2800\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=750\&lines=One+workspace.+Complete+operational+visibility.;Manage+Projects+%7C+Services+%7C+Incidents+%7C+Deployments;Built+with+the+MERN+Stack)." alt="Animated tagline"/>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=700&color=38BDF8&center=true&vCenter=true&width=800&lines=THE+COMMAND+CENTER+FOR+APPLICATION+OPERATIONS;MONITOR+%7C+MANAGE+%7C+ORGANIZE+%7C+DEPLOY;One+Platform.+Connected+Operations](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=2500\&pause=700\&color=38BDF8\&center=true\&vCenter=true\&width=800\&lines=THE+COMMAND+CENTER+FOR+APPLICATION+OPERATIONS;MONITOR+%7C+MANAGE+%7C+ORGANIZE+%7C+DEPLOY;One+Platform.+Connected+Operations)." alt="OpsPilot animated tagline"/>
 
 \<br/>\<br/>
 
-\<a href="[https://github.com/kishoreb13/OpsPilot](https://github.com/kishoreb13/OpsPilot)">\<img src="[https://img.shields.io/badge/PROJECT-OpsPilot-0B1F33?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/PROJECT-OpsPilot-0B1F33?style=for-the-badge\&logo=github\&logoColor=white)"/>\</a>
-\<img src="[https://img.shields.io/badge/STACK-MERN-087E8B?style=for-the-badge](https://img.shields.io/badge/STACK-MERN-087E8B?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/STATUS-Development-2563EB?style=for-the-badge](https://img.shields.io/badge/STATUS-Development-2563EB?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/PROJECT-OPSPILOT-0B1F33?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/PROJECT-OPSPILOT-0B1F33?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/ARCHITECTURE-MERN-087E8B?style=for-the-badge](https://img.shields.io/badge/ARCHITECTURE-MERN-087E8B?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/DOMAIN-CLOUD%20OPERATIONS-2563EB?style=for-the-badge](https://img.shields.io/badge/DOMAIN-CLOUD%20OPERATIONS-2563EB?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/STATUS-ACTIVE%20DEVELOPMENT-16A085?style=for-the-badge](https://img.shields.io/badge/STATUS-ACTIVE%20DEVELOPMENT-16A085?style=for-the-badge)"/>
 
-**A centralized operations workspace for managing application projects, services, incidents and deployment records.**
+\<br/>\<br/>
 
-[Explore Repository](https://github.com/kishoreb13/OpsPilot) · [Report an Issue](https://github.com/kishoreb13/OpsPilot/issues)
+**A unified workspace to manage projects, services, incidents and deployment activity.**
+
+[Overview](#-01--overview) · [Features](#-02--core-capabilities) · [Architecture](#-04--system-architecture) · [Technology](#-05--technology-stack) · [Installation](#-09--installation) · [Roadmap](#-12--roadmap)
 
 \</div>
 
 ---
 
-## ◈ 01 — The vision
+\<div align="center">
 
-Modern software teams work across multiple systems to manage applications, services, incidents and releases.
+# ◈ THE OPERATIONS COMMAND CENTER
 
-**OpsPilot** brings these essential operational workflows into one centralized web application.
+### One workspace. Connected operational workflows.
 
-Built using the MERN stack, it demonstrates full-stack engineering concepts including REST API development, JWT authentication, MongoDB persistence, data visualization and modular application architecture.
+\</div>
 
-### What OpsPilot brings together
+## ◈ 01 — Overview
 
-| Operational area | Capability                                  |
-| ---------------- | ------------------------------------------- |
-| Dashboard        | Operational summaries and deployment trends |
-| Projects         | Organize and manage application projects    |
-| Services         | Register and track application services     |
-| Incidents        | Record and manage operational incidents     |
-| Deployments      | Maintain deployment history and records     |
+**OpsPilot** is a full-stack Cloud Operations and Deployment Intelligence Platform developed using the MERN stack.
 
-## ◈ 02 — Platform capabilities
+It brings important application-management activities into one centralized interface, allowing users to organize projects, register services, record incidents and maintain deployment history.
 
-### ◉ Operational intelligence dashboard
+The project demonstrates practical software engineering concepts including REST API design, authentication, database integration, resource management and operational data visualization.
 
-- Centralized dashboard summaries.
-- Service status overview.
-- Recent deployment activity.
-- Seven-day deployment trend based on saved records.
+### The problem it addresses
 
-### ◉ Project management
+Application-related information is often spread across different tools and workflows. OpsPilot provides a single application to organize these essential operational records.
 
-- Create and manage projects.
-- Maintain project descriptions.
-- Organize application resources.
+| Challenge                                   | OpsPilot approach              |
+| ------------------------------------------- | ------------------------------ |
+| Scattered project information               | Centralized project management |
+| Disorganized service records                | Service registry               |
+| Difficult incident tracking                 | Incident management            |
+| Deployment history scattered across records | Deployment history dashboard   |
+| Limited operational overview                | Dashboard summaries and trends |
 
-### ◉ Service registry
+## ◈ 02 — Core capabilities
 
-- Register services against projects.
-- Maintain environment and status information.
-- Store manually entered demonstration metrics.
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-### ◉ Incident management
+### ◈ 01. Operations Dashboard
 
-- Create and review incidents.
-- Record severity and status.
-- Update incident status through the API.
+- Operational summary cards
+- Service status overview
+- Recent deployment records
+- Seven-day deployment trend
 
-### ◉ Deployment management
+\</td>
+\<td width="50%" valign="top">
 
-- Create deployment records.
-- Associate records with projects.
-- Review deployment history.
+### ◈ 02. Project Management
 
-### ◉ Authentication and security
+- Create and manage projects
+- Maintain project descriptions
+- Organize project information
+- View saved project records
 
-- JWT-based authentication.
-- Password hashing with bcrypt.
-- Protected API endpoints.
-- Request validation and centralized error handling.
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-## ◈ 03 — System architecture
+### ◈ 03. Service Registry
 
-OpsPilot uses a layered architecture separating the frontend, backend API and database.
+- Register application services
+- Associate services with projects
+- Manage environments and statuses
+- Store demonstration metrics
+
+\</td>
+\<td width="50%" valign="top">
+
+### ◈ 04. Incident Management
+
+- Create incident records
+- Track severity and status
+- Update incident status through the API
+- Maintain operational history
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### ◈ 05. Deployment Management
+
+- Create deployment records
+- Associate deployments with projects
+- Review deployment history
+- Generate dashboard trends from saved records
+
+\</td>
+\<td width="50%" valign="top">
+
+### ◈ 06. Authentication
+
+- User registration and login
+- JWT-based authentication
+- Password hashing
+- Protected API endpoints
+
+\</td>
+\</tr>
+\</table>
+
+## ◈ 03 — Platform workflow
+
+```mermaid
+flowchart LR
+    A([User Login]) --> B[Operations Dashboard]
+    B --> C[Manage Projects]
+    C --> D[Register Services]
+    D --> E[Track Incidents]
+    D --> F[Record Deployments]
+    E --> G[Operational Records]
+    F --> G
+    G --> H[(MongoDB)]
+    H --> I[Dashboard Summaries]
+```
+
+## ◈ 04 — System architecture
+
+OpsPilot follows a modular client-server architecture.
 
 ```mermaid
 flowchart TB
-    USER([User])
-
-    subgraph FRONTEND["PRESENTATION LAYER"]
-        REACT["React Application"]
-        ROUTER["Routing and UI Components"]
-        API_CLIENT["Axios API Client"]
-        REACT --> ROUTER --> API_CLIENT
+    subgraph CLIENT["FRONTEND — REACT"]
+      A["React UI"]
+      B["Components and Pages"]
+      C["Axios API Client"]
+      A --> B --> C
     end
 
-    subgraph BACKEND["APPLICATION LAYER"]
-        EXPRESS["Express REST API"]
-        JWT["JWT Authentication"]
-        VALIDATION["Request Validation"]
-        SERVICES["Application Routes"]
-        DASHBOARD["Dashboard Aggregation"]
-        EXPRESS --> JWT --> VALIDATION --> SERVICES
-        SERVICES --> DASHBOARD
+    subgraph SERVER["BACKEND — NODE / EXPRESS"]
+      D["REST API"]
+      E["JWT Authentication"]
+      F["Request Validation"]
+      G["Project / Service / Incident / Deployment Routes"]
+      H["Dashboard Aggregation"]
+      D --> E --> F --> G
+      G --> H
     end
 
-    subgraph DATABASE["DATA LAYER"]
-        MONGO[("MongoDB Atlas / MongoDB")]
-        MODELS["Mongoose Models"]
-        MONGO --- MODELS
+    subgraph DATABASE["DATABASE"]
+      I[("MongoDB")]
+      J["Mongoose Models"]
+      I --- J
     end
 
-    USER --> REACT
-    API_CLIENT <-->|"HTTP / JSON"| EXPRESS
-    SERVICES --> MODELS
-    DASHBOARD --> MODELS
+    C <-->|"HTTP / JSON"| D
+    G --> J
+    H --> J
 ```
 
 ### Request lifecycle
@@ -122,39 +178,54 @@ flowchart TB
 ```mermaid
 sequenceDiagram
     actor User
-    participant UI as React Frontend
-    participant API as Express API
+    participant Frontend
+    participant Backend
     participant Auth as JWT Middleware
-    participant DB as MongoDB
+    participant Database as MongoDB
 
-    User->>UI: Submit request
-    UI->>API: Send REST request
-    API->>Auth: Verify access token
-    Auth-->>API: Authentication result
-    API->>DB: Read or write data
-    DB-->>API: Return document
-    API-->>UI: JSON response
-    UI-->>User: Update interface
+    User->>Frontend: Perform an operation
+    Frontend->>Backend: Send API request
+    Backend->>Auth: Verify authentication
+    Auth-->>Backend: Authorized request
+    Backend->>Database: Read or update records
+    Database-->>Backend: Return data
+    Backend-->>Frontend: JSON response
+    Frontend-->>User: Display updated information
 ```
 
-## ◈ 04 — Technology ecosystem
+## ◈ 05 — Technology stack
 
 \<div align="center">
 
-| Frontend     | Backend    | Database        | Security         |
-| ------------ | ---------- | --------------- | ---------------- |
-| React        | Node.js    | MongoDB         | JWT              |
-| Vite         | Express    | Mongoose        | bcrypt           |
-| React Router | REST APIs  | Atlas support   | Protected routes |
-| Recharts     | JavaScript | Document models | Validation       |
+### FRONTEND
+
+\<img src="[https://skillicons.dev/icons?i=react,vite,html,css,js](https://skillicons.dev/icons?i=react,vite,html,css,js)" alt="Frontend technologies"/>
+
+### BACKEND
+
+\<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" alt="Backend technologies"/>
+
+### DATABASE AND DEVELOPMENT
+
+\<img src="[https://skillicons.dev/icons?i=mongodb,git,github,vscode](https://skillicons.dev/icons?i=mongodb,git,github,vscode)" alt="Database and development tools"/>
+
+\<br/>\<br/>
+
+| Category           | Technologies              |
+| ------------------ | ------------------------- |
+| Frontend           | React, Vite, React Router |
+| Styling            | CSS                       |
+| Visualization      | Recharts                  |
+| Backend            | Node.js, Express.js       |
+| Database           | MongoDB, Mongoose         |
+| Authentication     | JWT, bcryptjs             |
+| Validation         | Zod                       |
+| HTTP communication | Axios                     |
+| Testing            | Node.js test runner       |
 
 \</div>
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=react,vite,nodejs,express,mongodb,js,html,css,git,github](https://skillicons.dev/icons?i=react,vite,nodejs,express,mongodb,js,html,css,git,github)" alt="Technology stack icons"/>
-\</p>
-
-## ◈ 05 — Database design
+## ◈ 06 — Database design
 
 ```mermaid
 erDiagram
@@ -176,7 +247,6 @@ erDiagram
       ObjectId id
       string name
       string description
-      ObjectId owner
     }
 
     SERVICE {
@@ -184,7 +254,6 @@ erDiagram
       string name
       string environment
       string status
-      ObjectId project
     }
 
     INCIDENT {
@@ -199,7 +268,6 @@ erDiagram
       string version
       string status
       date createdAt
-      ObjectId project
     }
 
     AUDITLOG {
@@ -210,54 +278,68 @@ erDiagram
     }
 ```
 
-*Conceptual entity relationship diagram. Refer to the Mongoose model files for exact schema definitions.*
+*Conceptual data model. Refer to the actual Mongoose models for exact field definitions and relationships.*
 
-## ◈ 06 — API architecture
+## ◈ 07 — Security and engineering
 
-All protected endpoints require a valid JWT bearer token.
+| Engineering area    | Implementation               |
+| ------------------- | ---------------------------- |
+| Authentication      | JSON Web Tokens              |
+| Password protection | bcryptjs hashing             |
+| API protection      | Authentication middleware    |
+| Validation          | Zod                          |
+| Error management    | Centralized error middleware |
+| Security headers    | Helmet                       |
+| Cross-origin access | Configured CORS              |
+| Rate limiting       | express-rate-limit           |
+| Audit tracking      | Selected operation events    |
+
+## ◈ 08 — API reference
+
+Protected endpoints require a JWT bearer token:
 
 `Authorization: Bearer <token>`
 
-| Method              | Endpoint             | Purpose             |
+| Method              | Endpoint             | Description         |
 | ------------------- | -------------------- | ------------------- |
-| GET                 | `/api/health`        | API health check    |
-| POST                | `/api/auth/register` | Register user       |
-| POST                | `/api/auth/login`    | Authenticate user   |
+| GET                 | `/api/health`        | Health check        |
+| POST                | `/api/auth/register` | Create account      |
+| POST                | `/api/auth/login`    | User login          |
 | GET                 | `/api/auth/me`       | Current user        |
-| GET / POST / DELETE | `/api/projects`      | Project operations  |
-| GET / POST / PATCH  | `/api/services`      | Service operations  |
-| GET / POST / PATCH  | `/api/incidents`     | Incident operations |
+| GET / POST / DELETE | `/api/projects`      | Project management  |
+| GET / POST / PATCH  | `/api/services`      | Service management  |
+| GET / POST / PATCH  | `/api/incidents`     | Incident management |
 | GET / POST          | `/api/deployments`   | Deployment records  |
-| GET                 | `/api/dashboard`     | Dashboard summaries |
+| GET                 | `/api/dashboard`     | Dashboard data      |
 
-Detailed documentation:
+**Detailed documentation**
 
-- [`API Documentation`](docs/api-documentation.md)
-- [`Architecture Documentation`](docs/architecture.md)
+- [API Documentation](docs/api-documentation.md)
+- [Architecture Documentation](docs/architecture.md)
 
-## ◈ 07 — Local development
+## ◈ 09 — Installation
 
-### Requirements
+### Prerequisites
 
 - Node.js 20.19+ or 22.12+
 - npm
 - MongoDB or MongoDB Atlas
 - Git
 
-### Clone the repository
+### Step 01 — Clone
 
 ```bash
 git clone https://github.com/kishoreb13/OpsPilot.git
 cd OpsPilot
 ```
 
-### Install dependencies
+### Step 02 — Install dependencies
 
 ```bash
 npm install
 ```
 
-### Configure the backend
+### Step 03 — Backend configuration
 
 Create `server/.env`:
 
@@ -266,33 +348,37 @@ PORT=5000
 NODE_ENV=development
 CLIENT_URL=http://localhost:5173
 MONGODB_URI=mongodb://127.0.0.1:27017/opspilot
-JWT_SECRET=replace_with_a_long_random_secret
+JWT_SECRET=your_long_random_secret
 ```
 
-For MongoDB Atlas, use your own Atlas connection string.
+For MongoDB Atlas, use your own connection string.
 
-Create `client/.env` using `client/.env.example` as a reference:
+Create `client/.env` using `client/.env.example`:
 
 ```env
 VITE_API_URL=http://localhost:5000/api
 ```
 
-**Security:** Never upload `.env` files, database passwords or JWT secrets to GitHub.
+Never commit environment files or credentials.
 
-### Start the application
+### Step 04 — Start the application
 
 ```bash
 npm run dev
 ```
 
-| Application | Local URL                                      |
-| ----------- | ---------------------------------------------- |
-| Frontend    | [http://localhost:5173](http://localhost:5173) |
-| Backend API | [http://localhost:5000](http://localhost:5000) |
+\<div align="center">
 
-On a fresh database, the first registered account receives the admin role; subsequent accounts receive the engineer role.
+| Application | Address                 |
+| ----------- | ----------------------- |
+| Frontend    | `http://localhost:5173` |
+| Backend     | `http://localhost:5000` |
 
-## ◈ 08 — Testing and verification
+\</div>
+
+On a fresh database, the first registered user receives the admin role. Subsequent users receive the engineer role.
+
+## ◈ 10 — Testing
 
 Run backend unit tests:
 
@@ -306,15 +392,15 @@ Build the frontend:
 npm run build --workspace client
 ```
 
-Check API health:
+Test API health:
 
 ```bash
 curl http://localhost:5000/api/health
 ```
 
-The current automated unit tests cover pagination utilities. Broader API integration and frontend test coverage are future improvements.
+The current automated test suite covers pagination utilities. Additional API integration and frontend tests are planned.
 
-## ◈ 09 — Project structure
+## ◈ 11 — Repository structure
 
 ```text
 OpsPilot/
@@ -345,67 +431,47 @@ OpsPilot/
 │   └── testing-report.md
 │
 ├── package.json
-├── package-lock.json
 └── README.md
 ```
 
-## ◈ 10 — Product showcase
+## ◈ 12 — Roadmap
 
-Add real screenshots from your running application in `docs/screenshots/`.
+| Feature       | Current state             | Planned improvement             |
+| ------------- | ------------------------- | ------------------------------- |
+| Dashboard     | Database-backed summaries | Live operational telemetry      |
+| Monitoring    | Demo metrics              | Monitoring provider integration |
+| Deployments   | Saved deployment records  | CI/CD integration               |
+| Rollbacks     | Not implemented           | Rollback orchestration          |
+| Authorization | Basic role assignment     | Granular RBAC                   |
+| Audit         | Selected events           | Audit review interface          |
+| Testing       | Pagination unit tests     | Broader integration coverage    |
 
-Suggested screenshots:
+**Implementation scope:** Deployment records are currently stored in MongoDB; they do not trigger real infrastructure deployments or CI/CD pipelines. Service metrics are demonstration values, not live cloud telemetry.
 
-| Screenshot        | What it demonstrates     |
-| ----------------- | ------------------------ |
-| `dashboard.png`   | Main dashboard           |
-| `projects.png`    | Project management       |
-| `services.png`    | Service registry         |
-| `incidents.png`   | Incident management      |
-| `deployments.png` | Deployment records       |
-| `login.png`       | Authentication interface |
+## ◈ 13 — Project documentation
 
-After adding the files, display them here:
+- [API Documentation](docs/api-documentation.md)
+- [Architecture](docs/architecture.md)
+- [Testing Report](docs/testing-report.md)
+- [Code0 Activity Log](docs/code0-activity-log.md)
 
-```md
-![OpsPilot Dashboard](docs/screenshots/dashboard.png)
-```
+Code0 activities should be documented only after actually using the extension and independently verifying each result.
 
-## ◈ 11 — Engineering roadmap
-
-| Area          | Current scope                 | Future enhancement                 |
-| ------------- | ----------------------------- | ---------------------------------- |
-| Dashboard     | Database-backed summaries     | Live operational telemetry         |
-| Monitoring    | Manually entered demo metrics | Monitoring provider integration    |
-| Deployments   | Saved deployment records      | CI/CD pipeline integration         |
-| Rollbacks     | Not implemented               | Rollback orchestration             |
-| Authorization | Basic admin/engineer roles    | Granular RBAC                      |
-| Audit         | Selected operation events     | Full audit review interface        |
-| Testing       | Pagination unit tests         | API and frontend integration tests |
-
-> **Implementation transparency:** OpsPilot currently records deployment events; it does not execute real infrastructure deployments or CI/CD pipelines. Service metrics are demonstration values, not live monitoring data.
-
-## ◈ 12 — Development workflow
-
-This repository includes documentation for recording development activities and test outcomes.
-
-- [`Code0 Activity Log`](docs/code0-activity-log.md)
-- [`Testing Report`](docs/testing-report.md)
-
-Only record Code0 activities after actually performing them with the extension and independently verifying the results.
-
-## ◈ 13 — About the developer
+## ◈ 14 — Developer
 
 \<div align="center">
 
-### Kishore B.
+\<img src="[https://github.com/kishoreb13.png](https://github.com/kishoreb13.png)" width="110" alt="GitHub profile avatar" style="border-radius:50%"/>
+
+### KISHORE B.
 
 **Computer Science & Design | Full-Stack Development**
 
-Interested in building practical software products, backend systems and modern web applications.
+Building practical software applications and exploring backend engineering, web technologies and scalable application architecture.
 
 \<a href="[https://github.com/kishoreb13](https://github.com/kishoreb13)"> \<img src="[https://img.shields.io/badge/GitHub-kishoreb13-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-kishoreb13-181717?style=for-the-badge\&logo=github)"/> \</a>
 
-\<a href="[https://github.com/kishoreb13/OpsPilot](https://github.com/kishoreb13/OpsPilot)"> \<img src="[https://img.shields.io/badge/Explore-OpsPilot-0EA5E9?style=for-the-badge&logo=github](https://img.shields.io/badge/Explore-OpsPilot-0EA5E9?style=for-the-badge\&logo=github)"/> \</a>
+\<a href="[https://github.com/kishoreb13/OpsPilot](https://github.com/kishoreb13/OpsPilot)"> \<img src="[https://img.shields.io/badge/PROJECT-OpsPilot-087E8B?style=for-the-badge&logo=github](https://img.shields.io/badge/PROJECT-OpsPilot-087E8B?style=for-the-badge\&logo=github)"/> \</a>
 
 \</div>
 
@@ -413,10 +479,10 @@ Interested in building practical software products, backend systems and modern w
 
 \<div align="center">
 
-**OPS PILOT**
+### OPSPILOT
 
-*Observe. Organize. Operate.*
+**OBSERVE · ORGANIZE · OPERATE**
 
-\<sub>Designed and developed using the MERN stack.\</sub>
+\<sub>Designed and developed with the MERN stack.\</sub>
 
 \</div>
