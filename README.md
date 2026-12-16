@@ -1,18 +1,21 @@
-# OPSPILOT
 
-\<p align="center">
-&#x20; \<strong>CLOUD OPERATIONS & DEPLOYMENT INTELLIGENCE PLATFORM\</strong>
-\</p>
+<h1 align="center">OPSPILOT</h1>
 
-\<p align="center">
-&#x20; \<code>OBSERVE\</code> \&nbsp;·\&nbsp; \<code>ORGANIZE\</code> \&nbsp;·\&nbsp; \<code>OPERATE\</code>
-\</p>
+<h3 align="center">CLOUD OPERATIONS & DEPLOYMENT INTELLIGENCE PLATFORM</h3>
 
-\<p align="center">
-&#x20; A centralized operations workspace for managing projects, application services, deployment records, incidents, and operational visibility.
-\</p>
+<p align="center">
+  <code>OBSERVE</code> &nbsp;·&nbsp;
+  <code>ORGANIZE</code> &nbsp;·&nbsp;
+  <code>OPERATE</code>
+</p>
+
+<p align="center">
+  A centralized operations workspace for managing projects, application services,
+  deployment records, incidents, and operational visibility.
+</p>
 
 ---
+
 
 ## 01. Executive Overview
 
