@@ -481,46 +481,44 @@ Detailed activity documentation: [`docs/code0-activity-log.md`](docs/code0-activ
 
 ---
 
+
 ## 12. Code0 Assessment Evidence
 
-The following evidence folder contains screenshots from the five development activities.
+<details>
+<summary><strong>01 — Project Architecture Analysis</strong></summary>
 
-\<details>
-\<summary>\<strong>01 — Project Architecture Analysis\</strong>\</summary>
+![Project Architecture Analysis](Code0-Evidence/01-project-analysis.png)
 
+</details>
 
+<details>
+<summary><strong>02 — Deployment Management Analysis</strong></summary>
 
-\</details>
+![Deployment Management Analysis](Code0-Evidence/02-deployment-analysis.png)
 
-\<details>
-\<summary>\<strong>02 — Deployment Management Analysis\</strong>\</summary>
+</details>
 
+<details>
+<summary><strong>03 — Code Quality and Security Review</strong></summary>
 
+![Code Review](Code0-Evidence/03-code-review.png)
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<strong>03 — Code Quality and Security Review\</strong>\</summary>
+<details>
+<summary><strong>04 — Approved Code Improvement</strong></summary>
 
+![Code Improvement](Code0-Evidence/04-code-improvement.png)
 
+</details>
 
-\</details>
+<details>
+<summary><strong>05 — Testing and Verification</strong></summary>
 
-\<details>
-\<summary>\<strong>04 — Approved Code Improvement\</strong>\</summary>
+![Testing and Verification](Code0-Evidence/05-verification.png)
 
+</details>
 
-
-\</details>
-
-\<details>
-\<summary>\<strong>05 — Testing and Verification\</strong>\</summary>
-
-
-
-\</details>
-
----
 
 ## 13. Current Scope & Engineering Limitations
 
