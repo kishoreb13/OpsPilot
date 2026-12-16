@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+<div align="center">
 
 \<a href="[https://github.com/kishoreb13/OpsPilot](https://github.com/kishoreb13/OpsPilot)">
 \<img src="[https://capsule-render.vercel.app/api?type=venom&height=220&color=0:071A2B,35:123E63,70:087E8B,100:2563EB&text=OPSPILOT&fontColor=FFFFFF&fontSize=65&fontAlignY=42&desc=CLOUD%20OPERATIONS%20%26%20DEPLOYMENT%20INTELLIGENCE&descSize=16&descAlignY=65&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=220\&color=0:071A2B,35:123E63,70:087E8B,100:2563EB\&text=OPSPILOT\&fontColor=FFFFFF\&fontSize=65\&fontAlignY=42\&desc=CLOUD%20OPERATIONS%20%26%20DEPLOYMENT%20INTELLIGENCE\&descSize=16\&descAlignY=65\&animation=fadeIn)" width="100%" alt="OpsPilot"/>
@@ -25,13 +25,13 @@
 
 ---
 
-\<div align="center">
+<div align="center">
 
 # ◈ THE OPERATIONS COMMAND CENTER
 
 ### One workspace. Connected operational workflows.
 
-\</div>
+</div>
 
 ## ◈ 01 — Overview
 
