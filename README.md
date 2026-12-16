@@ -1,9 +1,11 @@
 
+<h1 align="center">OPSPILOT</h1>
 
-<div align="center">
-  <img src="docs/opspilot-banner.svg" width="100%" alt="OpsPilot Banner"/>
-</div>
+<h3 align="center">CLOUD OPERATIONS & DEPLOYMENT INTELLIGENCE PLATFORM</h3>
 
+<p align="center">
+  OBSERVE · ORGANIZE · OPERATE
+</p>
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&width=800&lines=ONE+WORKSPACE.+CONNECTED+OPERATIONS.;MANAGE+PROJECTS+%7C+SERVICES+%7C+INCIDENTS;ORGANIZE+DEPLOYMENT+ACTIVITY." alt="Animated tagline"/>
