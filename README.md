@@ -1,464 +1,581 @@
+# OPSPILOT
 
-<h1 align="center">OPSPILOT</h1>
+\<p align="center">
+&#x20; \<strong>CLOUD OPERATIONS & DEPLOYMENT INTELLIGENCE PLATFORM\</strong>
+\</p>
 
-<h3 align="center">CLOUD OPERATIONS & DEPLOYMENT INTELLIGENCE PLATFORM</h3>
+\<p align="center">
+&#x20; \<code>OBSERVE\</code> \&nbsp;·\&nbsp; \<code>ORGANIZE\</code> \&nbsp;·\&nbsp; \<code>OPERATE\</code>
+\</p>
 
-<p align="center">
-  OBSERVE · ORGANIZE · OPERATE
-</p>
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&width=800&lines=ONE+WORKSPACE.+CONNECTED+OPERATIONS.;MANAGE+PROJECTS+%7C+SERVICES+%7C+INCIDENTS;ORGANIZE+DEPLOYMENT+ACTIVITY." alt="Animated tagline"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/PROJECT-OPSPILOT-0B1F33?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/STACK-MERN-087E8B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DOMAIN-CLOUD%20OPERATIONS-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/STATUS-DEVELOPMENT-F59E0B?style=for-the-badge"/>
-
-### A centralized workspace for modern application operations.
-
-[Overview](#-01--overview) · [Features](#-02--capabilities) · [Architecture](#-04--architecture) · [Technology](#-05--technology-stack) · [Installation](#-09--installation) · [Roadmap](#-12--roadmap)
-
-</div>
+\<p align="center">
+&#x20; A centralized operations workspace for managing projects, application services, deployment records, incidents, and operational visibility.
+\</p>
 
 ---
 
-<div align="center">
+## 01. Executive Overview
 
-## ◈ THE OPERATIONS COMMAND CENTER
+**OpsPilot** is a full-stack Cloud Operations and Deployment Intelligence Platform built using the MERN stack. It provides a centralized environment where development teams can organize software projects, manage application services, maintain deployment records, track operational incidents, and review system activity through an integrated dashboard.
 
-**OBSERVE · ORGANIZE · OPERATE**
+The platform brings together essential operational workflows into a unified interface, reducing the need to manage project information and operational records across disconnected tools.
 
-</div>
+Designed around a modular client-server architecture, OpsPilot combines a React-based interface, an Express REST API, MongoDB persistence, and token-based authentication.
 
-## ◈ 01 — Overview
+### Product Vision
 
-**OpsPilot** is a full-stack Cloud Operations and Deployment Intelligence Platform built using the MERN stack.
+To provide development teams with a structured operational workspace that improves visibility, simplifies operational management, and creates a foundation for more intelligent cloud operations.
 
-It brings essential application-management workflows into one centralized interface, allowing users to organize projects, register services, track incidents and maintain deployment records.
+### Engineering Objectives
 
-### The problem we solve
+- Centralize project and application service management.
+- Establish a structured deployment record management workflow.
+- Improve incident visibility and lifecycle tracking.
+- Present operational information through dashboard analytics.
+- Implement secure authentication and protected API access.
+- Maintain selected operational activities through audit logging.
+- Build a modular, maintainable and extensible full-stack architecture.
 
-| Challenge | OpsPilot solution |
-|---|---|
-| Scattered project information | Centralized project management |
-| Disorganized service records | Service registry |
-| Incident tracking difficulties | Incident management |
-| Deployment history fragmentation | Deployment records |
-| Limited operational visibility | Dashboard summaries |
+---
 
-## ◈ 02 — Capabilities
+## 02. Platform Capabilities
 
-<table>
-<tr>
-<td width="50%" valign="top">
+OpsPilot is organized into interconnected operational modules.
 
-### ◈ 01. Operations Dashboard
+| Module                | Engineering Capability                              |
+| --------------------- | --------------------------------------------------- |
+| Operations Dashboard  | Aggregated operational metrics and visual summaries |
+| Project Management    | Project creation and lifecycle organization         |
+| Service Management    | Application service registration and metric updates |
+| Deployment Management | Deployment record creation and history tracking     |
+| Incident Management   | Incident creation, severity and status management   |
+| Authentication        | User registration, login and JWT authorization      |
+| Audit Logging         | Recording of selected operational activities        |
 
-- Operational summary cards
-- Service status overview
-- Recent deployment activity
-- Seven-day deployment trends
+### Operations Dashboard
 
-</td>
-<td width="50%" valign="top">
+Provides a centralized view of application operations.
 
-### ◈ 02. Project Management
+- Aggregated project and service information.
+- Service health indicators.
+- Deployment activity summaries.
+- Incident status information.
+- Deployment activity visualization using charts.
+- Recent operational records.
 
-- Create and manage projects
-- Maintain project descriptions
-- Organize application resources
-- Associate services with projects
+### Project Management
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+Provides the foundation for organizing software projects.
 
-### ◈ 03. Service Registry
+- Create and retrieve project records.
+- Associate operational resources with projects.
+- Maintain project-related information.
+- Delete projects through protected API operations.
 
-- Register application services
-- Manage environments and statuses
-- Associate services with projects
-- Store demonstration metrics
+### Service Management
 
-</td>
-<td width="50%" valign="top">
+Provides a structured way to maintain application service information.
 
-### ◈ 04. Incident Management
+- Register application services.
+- Retrieve registered service information.
+- Update demonstration service metrics.
+- Display service health indicators.
 
-- Create incident records
-- Record severity and status
-- Update incident status through API
-- Maintain incident information
+### Deployment Management
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+Maintains deployment activity records associated with projects and services.
 
-### ◈ 05. Deployment Management
+- Create deployment records.
+- Store deployment information in MongoDB.
+- Retrieve deployment history.
+- Display recent deployment activity through the dashboard.
 
-- Create deployment records
-- Associate records with projects
-- Review deployment history
-- Generate dashboard trends
+### Incident Management
 
-</td>
-<td width="50%" valign="top">
+Provides an operational incident tracking workflow.
 
-### ◈ 06. Authentication
+- Create incident records.
+- Track incident severity.
+- Update incident lifecycle status.
+- Retrieve incident information.
 
-- User registration and login
-- JWT authentication
-- Password hashing
-- Protected API routes
+---
 
-</td>
-</tr>
-</table>
+## 03. Technology Architecture
 
-## ◈ 03 — Application workflow
+OpsPilot follows a modular three-layer application architecture.
 
-```mermaid
-flowchart TD
-    A([User Login]) --> B[Operations Dashboard]
-    B --> C[Project Management]
-    C --> D[Service Registry]
-    D --> E[Incident Management]
-    D --> F[Deployment Records]
-    E --> G[(MongoDB)]
-    F --> G
-    G --> H[Dashboard Summaries]
-    H --> B
-```
+| Layer         | Technology                 | Responsibility                            |
+| ------------- | -------------------------- | ----------------------------------------- |
+| Presentation  | React 18, Vite             | User interface and application navigation |
+| Communication | Axios, REST APIs           | Frontend-backend communication            |
+| Application   | Node.js, Express.js        | API processing and business logic         |
+| Persistence   | MongoDB, Mongoose          | Data storage and document management      |
+| Security      | JWT, bcryptjs, Helmet      | Authentication and application security   |
+| Validation    | Zod                        | Request data validation                   |
+| Visualization | Recharts                   | Dashboard charts and analytics            |
+| UI Utilities  | React Router, Lucide React | Navigation and interface components       |
 
-## ◈ 04 — Architecture
-
-OpsPilot follows a modular client-server architecture.
+### High-Level System Architecture
 
 ```mermaid
 flowchart TB
+    USER["User / Operations Team"]
+
     subgraph FRONTEND["PRESENTATION LAYER"]
-        A["React + Vite"]
-        B["Pages and Components"]
-        C["Axios API Client"]
-        A --> B --> C
+        UI["React Application"]
+        ROUTER["React Router"]
+        AUTH["Authentication Context"]
+        AXIOS["Axios API Client"]
     end
 
     subgraph BACKEND["APPLICATION LAYER"]
-        D["Node.js + Express"]
-        E["JWT Authentication"]
-        F["Request Validation"]
-        G["Projects / Services / Incidents / Deployments"]
-        H["Dashboard Aggregation"]
-        D --> E --> F --> G
-        G --> H
+        API["Express REST API"]
+        JWT["JWT Authentication"]
+        VALIDATION["Request Validation"]
+        MODULES["Application Routes & Logic"]
+        DASHBOARD["Dashboard Aggregation"]
+        AUDIT["Audit Logging"]
     end
 
-    subgraph DATABASE["DATA LAYER"]
-        I[("MongoDB")]
-        J["Mongoose Models"]
-        I --- J
+    subgraph DATA["DATA LAYER"]
+        MONGOOSE["Mongoose ODM"]
+        DB[("MongoDB")]
     end
 
-    C <-->|"REST / JSON"| D
-    G --> J
-    H --> J
+    USER --> UI
+    UI --> ROUTER
+    ROUTER --> AUTH
+    AUTH --> AXIOS
+    AXIOS --> API
+    API --> JWT
+    API --> VALIDATION
+    JWT --> MODULES
+    VALIDATION --> MODULES
+    MODULES --> DASHBOARD
+    MODULES --> AUDIT
+    MODULES --> MONGOOSE
+    DASHBOARD --> MONGOOSE
+    AUDIT --> MONGOOSE
+    MONGOOSE --> DB
 ```
 
-### API request lifecycle
+### Request Lifecycle
+
+1. A user initiates an operation through the React interface.
+2. The frontend prepares the request using the Axios API client.
+3. Authentication information is attached to protected requests.
+4. Express receives the request and applies the configured middleware.
+5. Authentication and request validation are performed where required.
+6. Application logic processes the operation.
+7. Mongoose communicates with MongoDB.
+8. The API returns a structured response to the frontend.
+9. React updates the corresponding interface.
+
+---
+
+## 04. Core Application Workflows
+
+### Deployment Record Lifecycle
+
+Deployment management demonstrates the integration of the frontend, backend, authentication layer and database.
 
 ```mermaid
 sequenceDiagram
+    autonumber
     actor User
-    participant UI as React
-    participant API as Express
-    participant Auth as JWT Middleware
-    participant DB as MongoDB
+    participant React as React Frontend
+    participant Axios as Axios Client
+    participant Express as Express API
+    participant Mongo as MongoDB
 
-    User->>UI: Submit operation
-    UI->>API: REST request
-    API->>Auth: Verify token
-    Auth-->>API: Authorization result
-    API->>DB: Read or write record
-    DB-->>API: Return result
-    API-->>UI: JSON response
-    UI-->>User: Update interface
+    User->>React: Enter deployment details
+    React->>Axios: Submit deployment request
+    Axios->>Express: POST /api/deployments
+    Express->>Express: Authenticate request
+    Express->>Express: Validate request
+    Express->>Mongo: Create deployment record
+    Mongo-->>Express: Return saved record
+    Express-->>Axios: API response
+    Axios-->>React: Deployment data
+    React-->>User: Display deployment information
 ```
 
-## ◈ 05 — Technology stack
+**Implementation scope:** The current deployment module manages and stores deployment records. It does not execute deployments against cloud infrastructure or run external CI/CD pipelines.
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,vite,js,nodejs,express,mongodb,html,css,git,github,vscode" alt="Technology stack"/>
-
-</div>
-
-| Layer | Technologies |
-|---|---|
-| Frontend | React, Vite, React Router |
-| Styling | CSS |
-| Charts | Recharts |
-| Backend | Node.js, Express |
-| Database | MongoDB, Mongoose |
-| Authentication | JWT, bcryptjs |
-| Validation | Zod |
-| Security | Helmet, CORS, express-rate-limit |
-| API client | Axios |
-| Testing | Node.js test runner |
-
-## ◈ 06 — Data model
+### Incident Management Lifecycle
 
 ```mermaid
-erDiagram
-    USER ||--o{ PROJECT : owns
-    PROJECT ||--o{ SERVICE : contains
-    PROJECT ||--o{ DEPLOYMENT : records
-    USER ||--o{ INCIDENT : creates
-    USER ||--o{ AUDITLOG : generates
-
-    USER {
-      ObjectId id
-      string name
-      string email
-      string passwordHash
-      string role
-    }
-    PROJECT {
-      ObjectId id
-      string name
-      string description
-    }
-    SERVICE {
-      ObjectId id
-      string name
-      string environment
-      string status
-    }
-    INCIDENT {
-      ObjectId id
-      string title
-      string severity
-      string status
-    }
-    DEPLOYMENT {
-      ObjectId id
-      string version
-      string status
-    }
+flowchart TD
+    A["Incident Identified"] --> B["Create Incident Record"]
+    B --> C["Assign Severity"]
+    C --> D["Track Incident Status"]
+    D --> E["Update Incident"]
+    E --> F["Review Operational Information"]
 ```
 
-## ◈ 07 — Security and engineering
+---
 
-- JWT authentication for protected endpoints.
-- Password hashing using bcryptjs.
-- Basic admin and engineer role assignment.
-- Request validation using Zod.
-- Helmet security headers.
-- Configured CORS.
-- API rate limiting.
-- Centralized error handling.
-- Audit events for selected operations.
+## 05. Authentication & Application Security
 
-## ◈ 08 — API reference
+Security is incorporated into the application through multiple mechanisms.
 
-Protected endpoints require:
+| Mechanism                  | Implementation             |
+| -------------------------- | -------------------------- |
+| Authentication             | JSON Web Tokens            |
+| Password Protection        | bcryptjs password hashing  |
+| API Authorization          | Protected route middleware |
+| Request Validation         | Zod                        |
+| HTTP Security              | Helmet                     |
+| Cross-Origin Configuration | CORS                       |
+| Request Protection         | Express rate limiting      |
+| Error Management           | Centralized error handling |
+| Activity Tracking          | Selected audit log events  |
 
-`Authorization: Bearer <token>`
+### Authentication Flow
 
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/api/health` | Health check |
-| POST | `/api/auth/register` | Register account |
-| POST | `/api/auth/login` | Login |
-| GET | `/api/auth/me` | Current user |
-| GET / POST / DELETE | `/api/projects` | Project operations |
-| GET / POST / PATCH | `/api/services` | Service operations |
-| GET / POST / PATCH | `/api/incidents` | Incident operations |
-| GET / POST | `/api/deployments` | Deployment records |
-| GET | `/api/dashboard` | Dashboard summaries |
+```mermaid
+flowchart TD
+    A["User Login"] --> B["React Sends Credentials"]
+    B --> C["Express Authentication API"]
+    C --> D["Verify Password Hash"]
+    D --> E{"Credentials Valid?"}
+    E -->|No| F["Return Authentication Error"]
+    E -->|Yes| G["Generate JWT"]
+    G --> H["Return Authentication Response"]
+    H --> I["Frontend Stores Token"]
+    I --> J["Protected API Request"]
+    J --> K["JWT Middleware"]
+    K --> L["Authorized Application Access"]
+```
 
-See [`API Documentation`](docs/api-documentation.md).
+The application assigns the admin role to the first registered account in a fresh database and engineer to subsequent registrations. Actual authorization permissions depend on the configured backend middleware.
 
-## ◈ 09 — Installation
+---
+
+## 06. Database Architecture
+
+MongoDB is used as the primary persistence layer, with Mongoose providing schema-based document modeling.
+
+### Core Collections
+
+| Collection | Data Responsibility                     |
+| ---------- | --------------------------------------- |
+| User       | User accounts, credentials and roles    |
+| Project    | Software project information            |
+| Service    | Application service records and metrics |
+| Deployment | Deployment activity records             |
+| Incident   | Operational incident information        |
+| AuditLog   | Selected application activity records   |
+
+The application uses document references where applicable to associate related operational records.
+
+---
+
+## 07. REST API Reference
+
+**Base URL**
+
+```text
+http://localhost:5000/api
+```
+
+### Authentication
+
+| Method | Endpoint         | Description                 |
+| ------ | ---------------- | --------------------------- |
+| POST   | `/auth/register` | Register a user             |
+| POST   | `/auth/login`    | Authenticate a user         |
+| GET    | `/auth/me`       | Retrieve authenticated user |
+
+### Projects
+
+| Method | Endpoint        | Description       |
+| ------ | --------------- | ----------------- |
+| GET    | `/projects`     | Retrieve projects |
+| POST   | `/projects`     | Create a project  |
+| DELETE | `/projects/:id` | Delete a project  |
+
+### Services
+
+| Method | Endpoint                | Description            |
+| ------ | ----------------------- | ---------------------- |
+| GET    | `/services`             | Retrieve services      |
+| POST   | `/services`             | Create a service       |
+| PATCH  | `/services/:id/metrics` | Update service metrics |
+
+### Incidents
+
+| Method | Endpoint                | Description            |
+| ------ | ----------------------- | ---------------------- |
+| GET    | `/incidents`            | Retrieve incidents     |
+| POST   | `/incidents`            | Create an incident     |
+| PATCH  | `/incidents/:id/status` | Update incident status |
+
+### Deployments
+
+| Method | Endpoint       | Description                 |
+| ------ | -------------- | --------------------------- |
+| GET    | `/deployments` | Retrieve deployment records |
+| POST   | `/deployments` | Create a deployment record  |
+
+### Dashboard & Health
+
+| Method | Endpoint     | Description                    |
+| ------ | ------------ | ------------------------------ |
+| GET    | `/dashboard` | Retrieve dashboard information |
+| GET    | `/health`    | Check backend API health       |
+
+Protected API requests use Bearer token authentication:
+
+```http
+Authorization: Bearer <JWT_TOKEN>
+```
+
+---
+
+## 08. Repository Structure
+
+```text
+OpsPilot/
+│
+├── client/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── context/
+│   │   ├── services/
+│   │   └── ...
+│   ├── public/
+│   └── package.json
+│
+├── server/
+│   ├── models/
+│   ├── routes/
+│   ├── middleware/
+│   ├── ...
+│   └── package.json
+│
+├── docs/
+│   ├── architecture.md
+│   ├── api-documentation.md
+│   ├── code0-activity-log.md
+│   └── testing-report.md
+│
+├── Code0-Evidence/
+│   ├── 01-project-analysis.png
+│   ├── 02-deployment-analysis.png
+│   ├── 03-code-review.png
+│   ├── 04-code-improvement.png
+│   └── 05-verification.png
+│
+├── package.json
+├── package-lock.json
+└── README.md
+```
+
+---
+
+## 09. Local Development Setup
 
 ### Prerequisites
 
 - Node.js 20.19+ or 22.12+
 - npm
-- MongoDB or MongoDB Atlas
+- MongoDB Atlas or local MongoDB
 - Git
+- Visual Studio Code
 
-### Step 1 — Clone
+### Clone the Repository
 
 ```bash
 git clone https://github.com/kishoreb13/OpsPilot.git
 cd OpsPilot
 ```
 
-### Step 2 — Install dependencies
+### Install Dependencies
 
 ```bash
 npm install
 ```
 
-### Step 3 — Configure backend
+### Configure Environment Variables
 
-Create `server/.env`:
-
-```env
-PORT=5000
-NODE_ENV=development
-CLIENT_URL=http://localhost:5173
-MONGODB_URI=mongodb://127.0.0.1:27017/opspilot
-JWT_SECRET=replace_with_a_long_random_secret
-```
-
-Create `client/.env` using `client/.env.example`:
+Create a `.env` file inside the `server` directory using the provided environment example as a reference.
 
 ```env
-VITE_API_URL=http://localhost:5000/api
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_secure_random_secret
 ```
 
-Never commit credentials or `.env` files.
+Configure the frontend API URL according to the existing frontend environment configuration.
 
-### Step 4 — Run
+**Security note:** Never commit `.env` files, database credentials or private API keys to GitHub.
+
+### Start the Application
+
+From the root directory:
 
 ```bash
 npm run dev
 ```
 
-| Application | Address |
-|---|---|
-| Frontend | http://localhost:5173 |
-| Backend | http://localhost:5000 |
+### Access the Application
 
-On a fresh database, the first registered account receives the admin role; subsequent accounts receive the engineer role.
-
-## ◈ 10 — Testing
-
-```bash
-npm run test --workspace server
-```
-
-```bash
-npm run build --workspace client
-```
-
-```bash
-curl http://localhost:5000/api/health
-```
-
-The current automated unit tests cover pagination utility behavior. Broader integration tests remain future work.
-
-## ◈ 11 — Repository structure
-
-```text
-OpsPilot/
-├── client/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── context/
-│   │   ├── pages/
-│   │   ├── services/
-│   │   └── styles.css
-│   └── package.json
-├── server/
-│   ├── src/
-│   │   ├── config/
-│   │   ├── middleware/
-│   │   ├── models/
-│   │   ├── routes/
-│   │   └── utils/
-│   ├── test/
-│   └── package.json
-├── docs/
-│   ├── api-documentation.md
-│   ├── architecture.md
-│   ├── code0-activity-log.md
-│   └── testing-report.md
-├── .gitignore
-├── package.json
-└── README.md
-```
-
-## ◈ 12 — Screenshots and demo
-
-Add genuine screenshots from your running application to `docs/screenshots/`.
-
-Recommended screenshots:
-
-| File | Content |
-|---|---|
-| `dashboard.png` | Main dashboard |
-| `projects.png` | Project management |
-| `services.png` | Service registry |
-| `incidents.png` | Incident management |
-| `deployments.png` | Deployment history |
-| `login.png` | Login screen |
-
-Example:
-
-```md
-![OpsPilot Dashboard](docs/screenshots/dashboard.png)
-```
-
-## ◈ 13 — Roadmap
-
-| Area | Current implementation | Future improvement |
-|---|---|---|
-| Dashboard | Database-backed summaries | Live telemetry |
-| Monitoring | Demo metrics | Monitoring integration |
-| Deployments | Saved deployment records | CI/CD integration |
-| Rollbacks | Not implemented | Rollback orchestration |
-| Authorization | Basic role assignment | Granular RBAC |
-| Audit | Selected events | Audit review UI |
-| Testing | Pagination unit tests | Integration tests |
-
-**Transparency:** Deployment records are currently stored in MongoDB; they do not execute real infrastructure deployments or CI/CD pipelines. Service metrics are demonstration values, not live cloud telemetry.
-
-## ◈ 14 — Project documentation
-
-- [API Documentation](docs/api-documentation.md)
-- [Architecture](docs/architecture.md)
-- [Testing Report](docs/testing-report.md)
-- [Code0 Activity Log](docs/code0-activity-log.md)
-
-Record Code0 activities only after completing and independently verifying them.
-
-## ◈ 15 — Developer
-
-<div align="center">
-
-<img src="https://github.com/kishoreb13.png" width="110" alt="GitHub profile avatar"/>
-
-### KISHORE B.
-
-**Computer Science & Design | Full-Stack Development**
-
-Interested in building practical web applications, backend systems and software products.
-
-<a href="https://github.com/kishoreb13">
-<img src="https://img.shields.io/badge/GitHub-kishoreb13-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://github.com/kishoreb13/OpsPilot">
-<img src="https://img.shields.io/badge/PROJECT-OpsPilot-087E8B?style=for-the-badge"/>
-</a>
-
-</div>
+| Component       | Local Address                                                        |
+| --------------- | -------------------------------------------------------------------- |
+| Frontend        | [http://localhost:5173](http://localhost:5173)                       |
+| Backend         | [http://localhost:5000](http://localhost:5000)                       |
+| Health Endpoint | [http://localhost:5000/api/health](http://localhost:5000/api/health) |
 
 ---
 
-<div align="center">
+## 10. Build & Test Commands
 
-### OPSPILOT
+```bash
+# Install dependencies
+npm install
 
-**OBSERVE · ORGANIZE · OPERATE**
+# Start development environment
+npm run dev
 
-<sub>Built with React, Node.js, Express and MongoDB.</sub>
+# Build frontend
+npm run build --workspace client
 
-</div>
+# Run backend tests
+npm run test --workspace server
+```
+
+Test results should be documented using the actual output of executed commands.
+
+Detailed results: [`docs/testing-report.md`](docs/testing-report.md)
+
+---
+
+## 11. Code0-Assisted Engineering Workflow
+
+Code0 was used through the VS Code extension as an AI-assisted development tool during the development assessment.
+
+The workflow focused on understanding the existing system, tracing implementation paths, identifying improvement opportunities and validating an approved change.
+
+### Development Activities
+
+| No. | Activity                  | Objective                                                          |
+| --- | ------------------------- | ------------------------------------------------------------------ |
+| 01  | Architecture Analysis     | Understand frontend, backend, database and authentication          |
+| 02  | Deployment Flow Analysis  | Trace deployment data from React to MongoDB                        |
+| 03  | Code Quality Review       | Identify potential security, validation and maintainability issues |
+| 04  | Approved Code Improvement | Implement a selected low-risk improvement                          |
+| 05  | Independent Verification  | Check the changes using relevant tests and build commands          |
+
+### Engineering Approach
+
+**Understand → Analyse → Review → Improve → Verify**
+
+Code0-assisted analysis was treated as development assistance, while source changes and verification were reviewed against the actual project.
+
+Detailed activity documentation: [`docs/code0-activity-log.md`](docs/code0-activity-log.md)
+
+---
+
+## 12. Code0 Assessment Evidence
+
+The following evidence folder contains screenshots from the five development activities.
+
+\<details>
+\<summary>\<strong>01 — Project Architecture Analysis\</strong>\</summary>
+
+
+
+\</details>
+
+\<details>
+\<summary>\<strong>02 — Deployment Management Analysis\</strong>\</summary>
+
+
+
+\</details>
+
+\<details>
+\<summary>\<strong>03 — Code Quality and Security Review\</strong>\</summary>
+
+
+
+\</details>
+
+\<details>
+\<summary>\<strong>04 — Approved Code Improvement\</strong>\</summary>
+
+
+
+\</details>
+
+\<details>
+\<summary>\<strong>05 — Testing and Verification\</strong>\</summary>
+
+
+
+\</details>
+
+---
+
+## 13. Current Scope & Engineering Limitations
+
+OpsPilot is an operational management platform and a foundation for further cloud operations integration.
+
+The current implementation has the following boundaries:
+
+- Service metrics are demonstration values and are not collected from live infrastructure.
+- Deployment records are stored in MongoDB; actual deployment execution is not implemented.
+- External CI/CD pipeline integrations are not currently connected.
+- Automated infrastructure provisioning and rollback are outside the current implementation.
+- Audit logging records selected application events rather than providing a complete compliance audit system.
+- Automated test coverage can be expanded across the frontend and API workflows.
+
+These boundaries distinguish implemented functionality from future integration opportunities.
+
+---
+
+## 14. Future Roadmap
+
+| Area                    | Planned Enhancement                                |
+| ----------------------- | -------------------------------------------------- |
+| Cloud Monitoring        | Integrate live cloud infrastructure metrics        |
+| CI/CD                   | Connect external deployment pipelines              |
+| Deployment Intelligence | Add deployment execution and outcome tracking      |
+| Incident Operations     | Introduce real-time incident notifications         |
+| Automation              | Explore automated rollback workflows               |
+| Access Management       | Expand role-based permissions and team isolation   |
+| Observability           | Add structured logging and monitoring integrations |
+| Quality Engineering     | Expand automated frontend and API testing          |
+
+---
+
+## 15. Project Information
+
+| Attribute            | Details                    |
+| -------------------- | -------------------------- |
+| Project              | OpsPilot                   |
+| Category             | Full-Stack Web Application |
+| Architecture         | Client-Server / REST API   |
+| Frontend             | React                      |
+| Backend              | Node.js and Express.js     |
+| Database             | MongoDB                    |
+| Development Approach | Modular MERN Architecture  |
+| Repository           | GitHub                     |
+
+### Source Code
+
+**GitHub Repository**
+
+[https://github.com/kishoreb13/OpsPilot](https://github.com/kishoreb13/OpsPilot)
+
+---
+
+\<p align="center">   \<strong>OPSPILOT\</strong> \</p>
+
+\<p align="center">   CLOUD OPERATIONS & DEPLOYMENT INTELLIGENCE PLATFORM \</p>
+
+\<p align="center">
+&#x20; \<em>Built to organize operations. Designed to improve visibility. Ready to evolve.\</em>
+\</p>
