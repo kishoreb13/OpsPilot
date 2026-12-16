@@ -1,0 +1,12 @@
+{
+  "name": "opspilot",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["server", "client"],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w server\" \"npm run dev -w client\"",
+    "install:all": "npm install",
+    "test": "npm run test -w server"
+  },
+  "devDependencies": {"concurrently": "^9.1.2"}
+}

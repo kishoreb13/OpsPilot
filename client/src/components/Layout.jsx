@@ -1,0 +1,5 @@
+import {Outlet,useLocation} from 'react-router-dom';
+import {Bell,Search,Command} from 'lucide-react';
+import Sidebar from './Sidebar';
+const titles={'/':'Overview','/projects':'Projects','/services':'Infrastructure services','/incidents':'Incident center','/deployments':'Deployments'};
+export default function Layout(){const location=useLocation();return <div className="app-shell"><Sidebar/><main className="main-area"><header className="topbar"><div><div className="eyebrow">OPERATIONS / CONTROL PLANE</div><h1>{titles[location.pathname]||'Workspace'}</h1></div><div className="top-actions"><div className="search-hint"><Search size={15}/> Search workspace <kbd>⌘ K</kbd></div><button className="icon-button notification"><Bell size={18}/><i/></button><div className="top-avatar"><Command size={17}/></div></div></header><section className="page-content"><Outlet/></section><footer className="footer"><span>OPSPILOT PLATFORM <b>v1.0.0</b></span><span>All systems nominal <i className="pulse-dot"/></span></footer></main></div>}
