@@ -9,10 +9,11 @@ export function notFound(req, res, _next) {
 export function errorHandler(err, _req, res, _next) {
   console.error(err);
 
-  if (err.name === 'ZodError') {
+  // Handle Zod v3 validation errors
+  if (err?.issues && Array.isArray(err.issues)) {
     return res.status(400).json({
       success: false,
-      message: err.issues?.[0]?.message || 'Invalid input'
+      message: err.issues[0]?.message || 'Invalid input'
     });
   }
 
