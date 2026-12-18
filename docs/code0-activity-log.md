@@ -1,64 +1,89 @@
-# Code0 development activity log
+# Code0-assisted development experience and activity record
 
-The assessment requires 3–5 real development activities using the Code0 VS Code extension. Use Code0 in VS Code, review the proposed changes, run the relevant checks, and fill in the actual results below. These are suggested tasks, not claims that the activities have already been performed.
+## Tool and workflow
+
+Code0 was explored as an AI-assisted development tool through its VS Code extension. The intended workflow is to use it to understand unfamiliar code, trace a feature across frontend and backend layers, review implementation risks, propose focused changes and help plan verification.
+
+**Evidence and accuracy note:** An earlier repository-analysis attempt through Code0 reported that the repository was not indexed and could not be analysed. Therefore, this document does not claim that Code0 successfully inspected or modified the repository, nor does it claim that the activities below were completed. The activities are concrete examples for the assessment workflow. Record only the activities actually carried out in Code0 and retain genuine screenshots/output as evidence.
 
 Extension: https://marketplace.visualstudio.com/items?itemName=frigga.code0
 
-## Suggested activities
+## Five specific development activities
 
-### Activity 1 — Review API validation and error handling
+### 1. Full-stack architecture exploration
+**Goal:** Understand how the React client communicates with the Express API and MongoDB.
+
 Suggested Code0 prompt:
+> Analyse the OpsPilot repository structure. Trace the frontend API client, Express application setup, route modules, authentication middleware and Mongoose models. Summarize the request flow and identify the main feature boundaries. Do not modify files.
 
-> Review the Express API routes for validation and error-handling gaps. Do not change behavior without explaining the reason. Identify risky inputs and propose focused fixes.
+What to review:
+- Root npm workspace configuration.
+- Client API service and route/page structure.
+- Express route mounting and middleware.
+- Mongoose schemas and database connection.
 
-Independent verification:
-- Inspect every changed route.
-- Try valid and invalid request bodies.
-- Confirm validation errors return an appropriate 4xx response.
+### 2. Authentication and API security review
+**Goal:** Review registration, login and protected API behavior.
 
-### Activity 2 — Review React form behavior
 Suggested Code0 prompt:
+> Review the authentication implementation in OpsPilot. Trace registration, password hashing, login, JWT creation and protected-route verification. Identify security gaps and recommend minimal changes without weakening existing behavior.
 
-> Review the Projects, Services, Incidents, and Deployments forms for missing loading states, stale errors, and invalid submissions. Suggest small fixes that preserve the current UI and API contract.
+What to review:
+- Password hashing and comparison.
+- JWT secret configuration and token expiry.
+- Protected route middleware.
+- CORS, Helmet and rate limiting.
+- Error responses and sensitive data exposure.
 
-Independent verification:
-- Submit valid records.
-- Submit missing/invalid fields.
-- Refresh each list and confirm persisted records are displayed.
+### 3. Deployment and project workflow tracing
+**Goal:** Follow deployment records from the UI to persistent storage.
 
-### Activity 3 — Improve dashboard correctness
 Suggested Code0 prompt:
+> Trace the deployment creation and listing workflow from the React page through the Axios client and Express deployment routes to the Mongoose Deployment model. Verify project ownership checks and describe what the application does and does not automate.
 
-> Review the dashboard metrics and charts. Trace each displayed value to its API/database source and identify any sample or misleading metrics. Keep sample data clearly labelled or replace it with persisted data where appropriate.
+What to review:
+- Deployment form fields and request payload.
+- `POST /api/deployments` and `GET /api/deployments`.
+- Project ownership verification.
+- Deployment model fields and dashboard presentation.
 
-Independent verification:
-- Create deployment records on different days if possible.
-- Compare dashboard counts/chart with records in the Deployments page and database.
+### 4. Validation and error-handling review
+**Goal:** Find invalid-input and failure-path issues.
 
-### Activity 4 — Add automated tests
 Suggested Code0 prompt:
+> Review the project, service, incident and deployment route schemas. Identify missing validation, invalid ObjectId handling, duplicate-key cases and inconsistent error responses. Suggest focused changes and explain their impact before editing.
 
-> Review the existing Node.js test setup and add focused unit tests for pagination edge cases, including invalid page values, negative limits, and maximum limit clamping. Do not add unnecessary dependencies.
+What to review:
+- Zod validation constraints.
+- Missing and malformed fields.
+- Ownership checks and not-found responses.
+- Central error middleware behavior.
 
-Independent verification:
-- Run `npm run test --workspace server`.
-- Confirm all tests pass and inspect the assertions.
+### 5. Test planning and documentation quality
+**Goal:** Improve reproducibility for another developer or assessor.
 
-### Activity 5 — Review setup and security documentation
 Suggested Code0 prompt:
+> Review the npm scripts, server tests, README and setup instructions. Propose a practical verification checklist for health, authentication, protected routes and CRUD workflows. Do not mark any test as passed unless there is captured command output.
 
-> Review the README and environment examples for setup clarity and accidental secret exposure. Do not include real credentials. Suggest concise improvements and list any production limitations.
+What to review:
+- `npm run test --workspace server`.
+- `npm run build --workspace client`.
+- API health and auth behavior.
+- Environment variable documentation.
+- Actual screenshots and test evidence.
 
-Independent verification:
-- Follow the setup steps from a clean clone or a separate folder.
-- Confirm no real `.env` or credential values are committed.
+## How to record genuine Code0 usage
 
-## Record only completed activities
+Complete this table after performing the activity in Code0. Include the exact prompt used and the actual output or evidence.
 
-| Date | Activity | Actual Code0 prompt | Files changed | Independent verification performed | Outcome |
-|---|---|---|---|---|---|
-| [fill in] | [fill in] | [paste actual prompt] | [list files] | [commands/manual checks] | [actual result] |
-| [fill in] | [fill in] | [paste actual prompt] | [list files] | [commands/manual checks] | [actual result] |
-| [fill in] | [fill in] | [paste actual prompt] | [list files] | [commands/manual checks] | [actual result] |
-| [optional] | [fill in] | [paste actual prompt] | [list files] | [commands/manual checks] | [actual result] |
-| [optional] | [fill in] | [paste actual prompt] | [list files] | [commands/manual checks] | [actual result] |
+| Date | Activity | Exact prompt used | Files inspected/changed | Verification and actual outcome |
+|---|---|---|---|---|
+| [date] | Architecture exploration | [paste prompt] | [actual paths] | [actual result] |
+| [date] | Authentication review | [paste prompt] | [actual paths] | [actual result] |
+| [date] | Deployment workflow | [paste prompt] | [actual paths] | [actual result] |
+| [date] | Validation review | [paste prompt] | [actual paths] | [actual result] |
+| [date] | Testing/documentation | [paste prompt] | [actual paths] | [actual result] |
+
+## Reflection
+
+The useful role of an AI coding assistant in this project is to accelerate code navigation, explain cross-layer request flows, identify edge cases and generate a focused verification plan. Its suggestions still need to be checked against the source code and tested locally. Repository indexing/access limitations must be reported rather than presented as successful code analysis.
