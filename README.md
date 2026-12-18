@@ -228,9 +228,9 @@ npm run dev
 
 | Service | Local URL |
 |---|---|
-| Frontend | http://localhost:5173 |
-| Backend | http://localhost:5000 |
-| API health | http://localhost:5000/api/health |
+| Frontend | [http://localhost:5173](https://opspilot-omega.vercel.app/?utm_source=chatgpt.com) |
+| Backend | [http://localhost:5000](https://opspilot-api-kkew.onrender.com/?utm_source=chatgpt.com) |
+| API health | [http://localhost:5000/api/health](https://opspilot-api-kkew.onrender.com/api/health?utm_source=chatgpt.com) |
 
 For detailed setup and troubleshooting, see [Installation Guide](docs/INSTALLATION.md).
 
