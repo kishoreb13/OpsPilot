@@ -4,8 +4,6 @@
 
 🌐 **Live Application:** [Launch OpsPilot](https://opspilot-omega.vercel.app/)
 
-💻 **GitHub Repository:** [OpsPilot](https://github.com/kishoreb13/OpsPilot)
-<h1 align="center">OPSPILOT</h1>
 
 <h3 align="center">CLOUD OPERATIONS & DEPLOYMENT INTELLIGENCE PLATFORM</h3>
 
