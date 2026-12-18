@@ -558,6 +558,24 @@ These boundaries distinguish implemented functionality from future integration o
 
 ---
 
+
+
+## Submission Documentation
+
+The following documents provide the assessment hand-off and operating instructions:
+
+- [Project overview, features and architecture](docs/architecture.md)
+- [Installation and execution guide](docs/INSTALLATION.md)
+- [API endpoint notes and request examples](docs/api-documentation.md)
+- [Testing report, verification commands and known limitations](docs/testing-report.md)
+- [Code0-assisted development activity guide (five activities)](docs/code0-activity-log.md)
+- [Screenshots and short demo walkthrough](docs/DEMO.md)
+
+### Screenshots and demonstration
+
+Screenshots are intentionally not fabricated. Capture the running application using the walkthrough in [docs/DEMO.md](docs/DEMO.md), then add the images under `docs/screenshots/` and update the links there. The live application is available at [opspilot-omega.vercel.app](https://opspilot-omega.vercel.app/).
+
+
 ## 15. Project Information
 
 | Attribute            | Details                    |
